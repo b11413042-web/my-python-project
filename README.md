@@ -7,7 +7,7 @@ client = genai.Client(api_key=api_key)
 
 while True:
     I = input("3042說：")
-    if I == 'q': break
+    if I == 'x': break
     stream = client.models.generate_content_stream(
         model="gemini-3.5-flash",
         contents = I
